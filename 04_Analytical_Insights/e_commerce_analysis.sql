@@ -27,9 +27,6 @@ Purpose:
 
 --  Which states have the highest number of customers?
 
-    SELECT * from customers;
-    select * from geolocation;
-
     select TOP 10 
     customer_state, count(*) as customer_per_state 
     from customers 
@@ -475,6 +472,10 @@ Purpose:
 
 -- Which sellers have the highest order cancellation rates?
 
+SELECT
+COUNT(*) AS Total_seller,
+Cancellation_rate
+from(
     SELECT
     seller_id,
     ROUND((cancel_no_per_seller *100 / total_orders_per_seller),2) AS Cancellation_rate
@@ -495,21 +496,32 @@ Purpose:
             ON o.order_id = i.order_id
 
         GROUP BY i.seller_id) AS t
-    ORDER BY Cancellation_rate DESC;
+    )t
+    GROUP BY Cancellation_rate
+    ORDER BY Cancellation_rate;
 
 
 -- Which sellers receive the highest and lowest customer ratings?
 
+  SELECT 
+COUNT(*) AS Total_sellers,
+avg_rating
+FROM(
     SELECT i.seller_id, AVG(r.review_score) AS avg_rating
     FROM order_items as i
     LEFT JOIN order_reviews as r
     ON i.order_id = r.order_id
     GROUP BY i.seller_id
-    ORDER BY avg_rating DESC;
+    )t
+GROUP BY avg_rating
+ORDER BY avg_rating;
 
 -- How concentrated is business revenue among the top-performing sellers?
 
-
+SELECT
+avg_rating,
+SUM(Revenue_perct_by_seller) AS Total_Revenue_perct_of_sellers
+FROM(
     SELECT 
     i.seller_id, 
     AVG(r.review_score) AS avg_rating,
@@ -519,7 +531,9 @@ Purpose:
     LEFT JOIN order_reviews as r
     ON i.order_id = r.order_id
     
-    GROUP BY i.seller_id;
+    GROUP BY i.seller_id)t
+    GROUP BY avg_rating
+    ORDER BY avg_rating;
 
 
 
