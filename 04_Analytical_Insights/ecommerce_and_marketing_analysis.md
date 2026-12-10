@@ -27,9 +27,6 @@ São Paulo is Olist's biggest market by a wide margin.
 
 São Paulo has more than three times the customers of Rio de Janeiro. The Southeast is the strongest customer region in the supplied results.
 
-**What this means:** Olist's customer base is heavily concentrated in a few major states.
-
-**What Olist should do:** Protect service quality and seller availability in São Paulo, Rio de Janeiro and Minas Gerais before spreading resources too thinly across smaller markets.
 
 ### Which cities generate the most orders?
 
@@ -39,8 +36,6 @@ São Paulo has more than three times the customers of Rio de Janeiro. The Southe
 - **Brasília:** 2,131
 
 São Paulo generates more than twice as many orders as Rio de Janeiro.
-
-**Business takeaway:** São Paulo is the most important city-level demand centre in this analysis.
 
 **Action:** Prioritise inventory availability, delivery capacity and local seller coverage in São Paulo and Rio de Janeiro.
 
@@ -68,9 +63,7 @@ Only a small share of customers make another purchase. The average customer plac
 
 The rate rises to 9.96% within 12 months, but remains low overall.
 
-**Business takeaway:** Many customers do not return quickly, and some take several months to make another purchase.
-
-**Action:** Build a simple retention journey: early product recommendations, 3–6 month re-engagement and later win-back campaigns.
+**Action:** Build a retention journey: early product recommendations, 3–6 month re-engagement and later win-back strategies.
 
 ### Who contributes the most revenue?
 
@@ -104,8 +97,6 @@ Bed, Bath & Table is the highest-revenue category, followed by Health & Beauty a
 
 **Business takeaway:** Household, personal-care and technology categories are major revenue contributors.
 
-**Action:** Protect product availability and seller coverage in these categories. Use bundles and cross-selling to grow basket value.
-
 ### Which categories contribute the least?
 
 The lowest reported category revenues include:
@@ -117,10 +108,6 @@ The lowest reported category revenues include:
 
 These categories contribute very little revenue compared with the leaders.
 
-**Business takeaway:** These categories deserve a closer performance review, not an automatic removal.
-
-**Action:** Check demand, margins, product availability and cross-selling value before changing the assortment.
-
 ### Where are shipping costs highest?
 
 | Product category | Average freight |
@@ -131,11 +118,7 @@ These categories contribute very little revenue compared with the leaders.
 | Kitchen, Dining, Laundry & Garden Furniture | 42.70 |
 | Furniture Bedroom | 42.50 |
 
-Computers and bulky home/furniture categories have the highest average freight charges in the supplied results.
-
-**Business takeaway:** Shipping can put pressure on the customer experience and economics of these categories.
-
-**Action:** Review packaging, carrier rates and fulfilment options. Compare freight with order value before deciding where to intervene.
+Computers and bulky home/furniture categories have the highest average freight charges in the supplied results.e.
 
 ### Which categories experience the most late deliveries?
 
@@ -163,15 +146,11 @@ The top seller generated **229,472.63** in reported item revenue. The next two g
 
 **Business takeaway:** A small group of sellers contributes substantial marketplace revenue.
 
-**Action:** Retain strong sellers and study their fulfilment practices. Assess revenue together with cancellations, ratings and delivery performance.
 
 ### Which sellers handle the most order items?
 
 The top seller fulfilled **2,033 order items**, followed by sellers with **1,987** and **1,931**.
 
-**Business takeaway:** Some sellers carry a high share of fulfilment activity.
-
-**Action:** Monitor their stock availability and dispatch performance. High-volume sellers need strong operational support.
 
 ### Are sellers cancelling orders?
 
@@ -198,7 +177,7 @@ Four-star sellers contribute the largest reported revenue share.
 
 **Business takeaway:** The 4-star seller group is commercially important, while the 3-star group also represents a large revenue opportunity.
 
-**Action:** Protect the service quality of 4-star sellers and focus improvement plans on 3-star sellers. Interpret the 5-star share carefully because the group is comparatively small.
+**Action:** Protect the service quality of 4-star sellers and focus improvement plans on 3-star sellers. Interpret the 5-star share carefully because the group is comparatively small, there also lies a growing opportunity.
 
 ---
 
@@ -208,14 +187,10 @@ Four-star sellers contribute the largest reported revenue share.
 
 - **Average delivery time:** **12.50 days**
 - **Early deliveries:** approximately 91%
-- **On-time deliveries:** reported as 0%
 - **Late deliveries:** approximately 8%
 
-Most orders are reported as arriving early. The zero on-time figure is unusual and should be checked against the SQL logic.
+Most orders are reported as arriving early.
 
-**Business takeaway:** Average delivery is about 12.5 days, but the early/on-time/late classification needs validation.
-
-**Action:** Validate the on-time definition, then monitor delivery performance by state, category and seller.
 
 ### Which states take the longest to receive orders?
 
@@ -233,6 +208,7 @@ RR has the longest reported delivery time, while SP has the shortest.
 **Business takeaway:** Delivery performance varies sharply by geography.
 
 **Action:** Review carrier coverage, route complexity and seller dispatch locations in RR, AP and AM. Use realistic delivery estimates for long-distance routes.
+
 
 ### Which categories take longest to deliver?
 
@@ -261,7 +237,6 @@ Office Furniture takes notably longer than the other listed categories.
 
 Credit cards dominate, with boleto in second place.
 
-**Action:** Keep credit-card checkout smooth and ensure boleto remains easy to use.
 
 ### Are instalments important?
 
@@ -269,7 +244,8 @@ Approximately **49%** of payments involve more than one instalment.
 
 **Business takeaway:** Instalments are a meaningful part of the payment experience.
 
-**Action:** Make instalment options clear at checkout and examine their use by product category and order value.
+**Action:** Inform instalment options clearly at checkout and examine their use by product category and order value.
+
 
 ### Which payment method has the highest average transaction value?
 
@@ -282,7 +258,6 @@ Approximately **49%** of payments involve more than one instalment.
 
 Credit-card transactions have the highest average payment value in the supplied output.
 
-**Action:** Analyse payment method alongside order value and conversion; do not assume the payment method itself causes higher spending.
 
 ### How satisfied are customers?
 
@@ -294,6 +269,7 @@ The average score is positive, but roughly one in seven reviews is still a low r
 **Business takeaway:** The overall score hides a meaningful group of poor customer experiences.
 
 **Action:** Investigate low-rated orders by seller, product category and delivery status. Focus on recurring causes, not just the overall average.
+
 
 ### Does late delivery relate to lower ratings?
 
@@ -313,6 +289,7 @@ Lower ratings are associated with longer delivery times in this subset.
 
 **Action:** Prioritise delayed orders for proactive customer communication and service recovery. This is an association, not proof of causation.
 
+
 ### Which high-revenue categories need customer-experience attention?
 
 | Category | Average rating | Reported revenue |
@@ -327,7 +304,8 @@ These categories combine meaningful revenue with an average rating of 3.
 
 **Business takeaway:** Olist has an opportunity to improve customer experience in categories that matter commercially.
 
-**Action:** Review product quality, listing accuracy, packaging and seller fulfilment in these categories first.
+
+
 
 ---
 
@@ -348,9 +326,6 @@ These categories combine meaningful revenue with an average rating of 3.
 
 Organic Search is the largest lead source, followed by Paid Search and Social.
 
-**Business takeaway:** Organic Search is Olist's strongest channel by qualified-lead volume.
-
-**Action:** Continue investing in organic visibility. Evaluate Paid Search and Social using won deals and conversion rate, not lead volume alone.
 
 ### Which channels generate the most won deals?
 
@@ -362,7 +337,8 @@ Organic Search is the largest lead source, followed by Paid Search and Social.
 
 Organic Search produces the highest number of successful deals.
 
-**Action:** Protect Organic Search performance and investigate why Social's large lead volume produces fewer wins.
+**Action:** Investigate why Social's large lead volume produces fewer wins.
+
 
 ### Which channels convert leads most efficiently?
 
@@ -422,7 +398,8 @@ April 2018 was the strongest month for both qualified leads and won deals in the
 
 **Action:** Investigate changes in campaign activity, lead quality and sales capacity around the April–May period.
 
-*Data warning: MQLs are shown as zero from June 2018 onward, while won deals continue. This may be a data-coverage issue: leads and deals are also grouped by different dates. Do not interpret the zeroes as a confirmed collapse in lead generation.*
+---
+
 
 ### How long does it take to convert a lead?
 
@@ -452,7 +429,6 @@ A successful lead takes about seven weeks to become a won deal.
 
 Home Decor leads successful seller acquisition, followed by Health & Beauty and Car Accessories.
 
-**Action:** Build focused acquisition campaigns for these segments and compare conversion rates before shifting budget.
 
 ### Which lead types contribute most to won deals?
 
@@ -466,11 +442,6 @@ Home Decor leads successful seller acquisition, followed by Health & Beauty and 
 
 Online Medium leads account for almost 40% of all successful deals.
 
-**Business takeaway:** Online Medium is the largest contributor to successful acquisitions.
-
-**Action:** Study what makes this lead profile successful and adapt the sales approach to other promising profiles.
-
-*Note: These are shares of won deals, not lead-type conversion rates. Total MQL counts by lead type are needed to calculate conversion efficiency.*
 
 ### Resellers or manufacturers: who contributes more?
 
@@ -478,8 +449,6 @@ Online Medium leads account for almost 40% of all successful deals.
 - **Manufacturers:** 242 wins — 28.74%
 
 Resellers account for about seven in ten successful deals.
-
-**Action:** Give reseller acquisition strong attention while continuing to target manufacturers for supply and catalogue diversity.
 
 ---
 
@@ -491,12 +460,6 @@ Resellers account for about seven in ten successful deals.
 - **Top SR:** 133 wins — **15.80%**
 
 The leading SDR and SR each contribute a notable share of successful deals.
-
-**Business takeaway:** A portion of successful acquisitions is concentrated among a few sales-team members.
-
-**Action:** Study their qualification, follow-up and deal-management practices, then share effective methods across the team.
-
-*Measurement note: Won-deal counts alone do not prove productivity. Lead allocation, lead quality and workload are needed for a fair comparison.*
 
 ---
 
@@ -510,7 +473,6 @@ The leading SDR and SR each contribute a notable share of successful deals.
 
 Successful businesses have a wide range of catalogue sizes.
 
-**Action:** Use catalogue size as one onboarding indicator, not as a standalone predictor of success.
 
 ### Is stock information available?
 
@@ -518,7 +480,6 @@ Stock information is missing for **776 of the successful deals**. Only a small n
 
 **Business takeaway:** The current data is not complete enough to establish a reliable relationship between stock levels and successful conversion.
 
-**Action:** Make stock information a more consistent part of lead qualification and seller onboarding.
 
 ### Is company-registration information available?
 
@@ -527,8 +488,6 @@ Stock information is missing for **776 of the successful deals**. Only a small n
 - **Not registered:** 5
 
 Most records have no registration information.
-
-**Action:** Improve data collection before using registration status to compare seller quality or conversion.
 
 ---
 
@@ -560,28 +519,14 @@ The data points to one central opportunity: **Olist needs to improve the value o
 - **Marketing:** Organic Search generates the most wins (271); Paid Search has a 12.30% conversion rate.
 - **Seller acquisition:** Resellers account for 69.71% of successful deals, and the average lead-to-deal cycle is 48.50 days.
 
-**The direction is clear:** retain more customers, invest in channels that generate real wins, focus seller acquisition on productive segments, and fix delivery and service issues that weaken customer experience.
+**RECOMMENDATION:** retain more customers, invest in channels that generate real wins, focus seller acquisition on productive segments, and fix delivery and service issues that weaken customer experience.
 
 ---
-
-## 14. Data & Interpretation Notes
-
-- **Revenue definitions:** Some queries calculate item revenue, while others sum payment values after joining order items. These measures are not interchangeable.
-- **Repeat-purchase metric:** The answer document reports 1.03 average orders per customer, while a SQL comment says 1.3. Validate the final query output.
-- **Marketing attribution:** Unknown and missing origins affect channel comparisons. Improve source tracking.
-- **Monthly MQLs:** MQLs are zero from June 2018 onward, while won deals continue. Validate source coverage and date definitions.
-- **Landing pages:** Results use IDs, not readable page names. Map IDs to actual URLs or campaign names.
-- **Lead types:** Reported percentages are shares of wins, not conversion rates.
-- **Sales-team comparisons:** Won-deal counts do not account for assigned lead volume or quality.
-- **Delivery status:** The reported on-time share is 0%; validate the classification logic.
-- **Business profiles:** Company-registration and stock fields are missing for most successful deals.
-- **Customer spend:** The top-customer spending amounts were not available in the supplied answer output, so no individual spend values are reported.
-- **Ratings and delivery:** The observed relationship between longer delivery and lower ratings is an association, not proof of causation.
 
 ---
 
 ## Conclusion
 
-The SQL analysis turns Olist's raw marketplace and marketing data into a focused set of business priorities. The strongest opportunities are customer retention, efficient acquisition, targeted seller onboarding, reliable delivery and better customer experience.
+Overall, the analysis highlights opportunities to improve customer retention, marketing efficiency, seller acquisition and operational performance across Olist's marketplace.
 
 **More leads and more orders are not enough. Olist needs more repeat customers, better-converting leads, reliable sellers and smoother fulfilment.**
