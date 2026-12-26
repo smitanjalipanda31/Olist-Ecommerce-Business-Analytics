@@ -74,7 +74,7 @@ Olist-Business-Analytics/
 ├── 03_Data_Validation/
 │   ├── ecommerce_data_validation.sql
 │   ├── marketing_data_validation.sql
-│   └── data_quality_findings.md
+│  
 │
 ├── 04_Analytical_Insights/
 │   ├── ecommerce_analysis.sql
@@ -102,9 +102,9 @@ Through this project, the focus is on developing practical skills in:
 
 ## Project Status
 
-**Currently in progress.**
+**COMPLETED**
 
-The project is being developed in stages, beginning with data understanding and validation, followed by SQL-based business analysis and visualization.
+The project is developed in stages, beginning with data understanding and validation, followed by SQL-based business analysis and visualization.
 
 ---
 
