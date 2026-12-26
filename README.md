@@ -76,9 +76,14 @@ Olist-Business-Analytics/
 │   ├── marketing_data_validation.sql
 │   └── data_quality_findings.md
 │
-└── 04_Analytical_Insights/
-    ├── ecommerce_analysis.sql
-    └── marketing_analysis.sql
+├── 04_Analytical_Insights/
+│   ├── ecommerce_analysis.sql
+│   └── marketing_analysis.sql
+│
+└── 05_PowerBI_Dashboard/
+    ├── dashboard_overview.md
+    └── Dashboard_Screenshots/
+        ├── executive_overview.png
 ```
 
 *Dashboard files and additional visualization documentation can be incorporated as the project progresses.*
